@@ -1,0 +1,484 @@
+/* "Minimalist Luxury" Theme */
+body {
+  font-family: "Lato", sans-serif; /* Modern sans-serif */
+  background-color: #fafafa;
+  margin: 0;
+  color: #333;
+}
+.header {
+  background-color: #ffffff;
+  padding: 1rem 2rem;
+  border-bottom: 1px solid #e0e0e0;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.02);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.logo {
+  font-family: "Lora", serif; /* Classic serif */
+  font-size: 1.8rem;
+  color: #2f4858; /* Deep Forest Green */
+  font-weight: 500;
+  text-decoration: none;
+}
+.nav a {
+  font-size: 1rem;
+  color: #333;
+  text-decoration: none;
+  margin-left: 1.5rem;
+  font-weight: 700;
+  transition: color 0.3s ease;
+}
+.nav a:hover {
+  color: #2f4858;
+}
+.container {
+  max-width: 1200px;
+  margin: 2rem auto;
+  padding: 0 1rem;
+}
+.hero h1 {
+  font-family: "Lora", serif;
+  font-size: 2.5rem;
+  text-align: center;
+  color: #2f4858;
+  margin-bottom: 2rem;
+}
+.product-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 2rem;
+}
+.product-card {
+  background-color: #ffffff;
+  border: 1px solid #e0e0e0;
+  border-radius: 8px;
+  overflow: hidden; /* For the image */
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.05);
+  transition: box-shadow 0.3s ease;
+}
+.product-card:hover {
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+}
+.product-card img {
+  width: 100%;
+  height: 250px;
+  object-fit: cover;
+  background-color: #f4f4f4; /* Placeholder color */
+}
+.product-info {
+  padding: 1.25rem;
+}
+.product-info h3 {
+  font-family: "Lora", serif;
+  font-size: 1.4rem;
+  margin: 0 0 0.5rem 0;
+}
+.product-info p {
+  font-size: 1rem;
+  color: #666;
+  margin: 0 0 1rem 0;
+}
+.product-info .price {
+  font-size: 1.2rem;
+  font-weight: 700;
+  color: #2f4858;
+}
+
+/* ========================================= */
+/* Form Styles (for Login, Register, etc.) */
+/* ========================================= */
+
+.form-container {
+  max-width: 500px;
+  margin: 2rem auto;
+  background-color: #ffffff;
+  padding: 2.5rem;
+  border-radius: 8px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+  border-top: 5px solid #2f4858; /* Our theme color */
+}
+
+.form-container h1 {
+  font-family: "Lora", serif;
+  text-align: center;
+  margin-top: 0;
+  color: #2f4858;
+}
+
+.form-group {
+  margin-bottom: 1.5rem;
+}
+
+.form-group label {
+  display: block;
+  margin-bottom: 0.5rem;
+  font-weight: bold;
+}
+
+.form-group input {
+  width: 100%;
+  padding: 0.75rem;
+  border: 1px solid #e0e0e0;
+  border-radius: 4px;
+  box-sizing: border-box; /* Fixes padding issue */
+}
+
+.btn {
+  width: 100%;
+  padding: 0.85rem;
+  border: none;
+  border-radius: 4px;
+  background-color: #2f4858; /* Primary color */
+  color: white;
+  font-size: 1rem;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.btn:hover {
+  background-color: #3e5f72;
+}
+
+.form-message {
+  text-align: center;
+  margin-top: 1.5rem;
+}
+
+.form-message a {
+  color: #2f4858;
+  font-weight: bold;
+  text-decoration: none;
+}
+.form-message a:hover {
+  text-decoration: underline;
+}
+
+/* ========================================= */
+/* Message Box Styles (Errors & Success) */
+/* ========================================= */
+
+.error-message {
+  color: #d32f2f;
+  background-color: #ffebee;
+  border: 1px solid #d32f2f;
+  padding: 0.75rem;
+  border-radius: 4px;
+  text-align: center;
+  margin-bottom: 1rem;
+}
+
+.success-message {
+  color: #1b5e20;
+  background-color: #e8f5e9;
+  border: 1px solid #1b5e20;
+  padding: 0.75rem;
+  border-radius: 4px;
+  text-align: center;
+  margin-bottom: 1rem;
+}
+
+/* ========================================= */
+/* Dashboard Page Styles                   */
+/* ========================================= */
+
+.dashboard-container {
+    max-width: 900px; /* Wider than the form */
+    margin: 2rem auto;
+    background-color: #FFFFFF;
+    padding: 2.5rem;
+    border-radius: 8px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+}
+
+.dashboard-container h1 {
+    font-family: 'Lora', serif;
+    font-size: 2.2rem;
+    color: #2F4858;
+    margin-top: 0;
+}
+
+.dashboard-intro {
+    font-size: 1.1rem;
+    color: #555;
+    margin-bottom: 2rem;
+}
+
+.dashboard-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr; /* Two equal columns */
+    gap: 1.5rem;
+}
+
+.dashboard-card {
+    background-color: #FAFAFA; /* Off-white card */
+    border: 1px solid #E0E0E0;
+    border-radius: 8px;
+    padding: 1.5rem;
+}
+
+.dashboard-card h3 {
+    font-family: 'Lora', serif;
+    color: #2F4858;
+    margin-top: 0;
+    border-bottom: 2px solid #E0E0E0;
+    padding-bottom: 0.5rem;
+}
+
+.dashboard-card p {
+    color: #666;
+    margin-bottom: 1.5rem;
+}
+
+/* A new "secondary" button style */
+.btn-secondary {
+    display: inline-block;
+    padding: 0.6rem 1.2rem;
+    border: 2px solid #2F4858;
+    border-radius: 4px;
+    background-color: transparent;
+    color: #2F4858;
+    font-size: 0.9rem;
+    font-weight: bold;
+    text-decoration: none;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.btn-secondary:hover {
+    background-color: #2F4858;
+    color: white;
+}
+
+.dashboard-logout {
+    margin-top: 2rem;
+    text-align: right;
+}
+
+.dashboard-logout a {
+    color: #D32F2F; /* Red color for logout */
+    font-weight: bold;
+    text-decoration: none;
+}
+.dashboard-logout a:hover {
+    text-decoration: underline;
+}
+/* Removes blue color and underline from product card links */
+.product-card-link {
+    text-decoration: none;
+    color: inherit; /* Inherits the color from the parent */
+}
+/* ========================================= */
+/* Product Page Styles                     */
+/* ========================================= */
+/* Let's move the product.php styles here! */
+.product-container {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 2rem;
+    margin-top: 2rem;
+}
+.product-image img {
+    width: 100%;
+    border-radius: 8px;
+    border: 1px solid #E0E0E0;
+}
+.product-details h1 {
+    font-family: 'Lora', serif;
+    font-size: 2.5rem;
+    color: #2F4858;
+    margin-top: 0;
+}
+.product-details .price {
+    font-size: 1.8rem;
+    font-weight: 700;
+    color: #2F4858;
+    margin: 1rem 0;
+}
+.product-details .description {
+    font-size: 1.1rem;
+    color: #555;
+    line-height: 1.6;
+}
+.cart-form {
+    margin-top: 2rem;
+    display: flex;
+    align-items: center;
+}
+.cart-form label {
+    font-weight: bold;
+    margin-right: 1rem;
+}
+.cart-form input[type="number"] {
+    width: 70px;
+    padding: 0.75rem;
+    border: 1px solid #E0E0E0;
+    border-radius: 4px;
+    font-size: 1rem;
+}
+.cart-form .btn {
+    width: auto; /* Override the 100% width */
+    margin-left: 1.5rem;
+}
+
+/* ========================================= */
+/* Shopping Cart Page Styles               */
+/* ========================================= */
+
+.cart-table {
+    width: 100%;
+    border-collapse: collapse; /* Clean, modern table lines */
+    margin-top: 1.5rem;
+    background-color: #FFFFFF;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+}
+
+.cart-table thead {
+    background-color: #FAFAFA;
+}
+
+.cart-table th, .cart-table td {
+    text-align: left;
+    padding: 1rem;
+    border-bottom: 1px solid #E0E0E0;
+}
+
+.cart-table th {
+    font-family: 'Lora', serif;
+    color: #333;
+}
+
+.cart-img {
+    width: 100px;
+}
+.cart-img img {
+    width: 100%;
+    height: auto;
+    border-radius: 4px;
+}
+
+.remove-link {
+    color: #D32F2F;
+    font-size: 0.9rem;
+    text-decoration: none;
+}
+.remove-link:hover {
+    text-decoration: underline;
+}
+
+.cart-summary {
+    margin-top: 2rem;
+    text-align: right;
+    background-color: #FFFFFF;
+    padding: 2rem;
+    border-radius: 8px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+}
+
+.cart-summary h2 {
+    font-family: 'Lora', serif;
+    color: #2F4858;
+    margin: 0 0 1.5rem 0;
+}
+/* We can re-use the .btn class for the checkout button */
+/* ========================================= */
+/* Checkout Page Styles                    */
+/* ========================================= */
+
+.checkout-container {
+    display: grid;
+    grid-template-columns: 2fr 1fr; /* Form is wider (2 parts), Summary is smaller (1 part) */
+    gap: 2rem;
+    margin-top: 2rem;
+}
+
+/* Responsive: On mobile, stack them */
+@media (max-width: 768px) {
+    .checkout-container {
+        grid-template-columns: 1fr;
+    }
+}
+
+.checkout-form {
+    background-color: #FFFFFF;
+    padding: 2rem;
+    border-radius: 8px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+}
+
+.checkout-form h3 {
+    font-family: 'Lora', serif;
+    color: #2F4858;
+    border-bottom: 1px solid #E0E0E0;
+    padding-bottom: 0.5rem;
+    margin-bottom: 1.5rem;
+    margin-top: 1.5rem;
+}
+
+.checkout-form h3:first-of-type {
+    margin-top: 0;
+}
+
+/* To put City and Zip side-by-side */
+.form-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1rem;
+}
+
+.checkout-form textarea {
+    width: 100%;
+    padding: 0.75rem;
+    border: 1px solid #E0E0E0;
+    border-radius: 4px;
+    font-family: 'Lato', sans-serif;
+}
+
+/* Order Summary Box */
+.order-summary {
+    background-color: #FAFAFA;
+    padding: 2rem;
+    border-radius: 8px;
+    border: 1px solid #E0E0E0;
+    height: fit-content; /* Only take up as much height as needed */
+}
+
+.order-summary h3 {
+    font-family: 'Lora', serif;
+    color: #2F4858;
+    margin-top: 0;
+    margin-bottom: 1.5rem;
+}
+
+.summary-items {
+    border-bottom: 2px solid #E0E0E0;
+    margin-bottom: 1rem;
+    padding-bottom: 1rem;
+}
+
+.summary-row {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 0.8rem;
+    font-size: 0.95rem;
+    color: #555;
+}
+
+.summary-total {
+    display: flex;
+    justify-content: space-between;
+    font-weight: 700;
+    font-size: 1.2rem;
+    color: #2F4858;
+}
+
+.payment-methods {
+    margin-bottom: 2rem;
+}
+
+.payment-option {
+    display: block;
+    margin-bottom: 0.5rem;
+    cursor: pointer;
+}

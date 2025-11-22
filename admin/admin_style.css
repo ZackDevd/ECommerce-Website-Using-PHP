@@ -1,0 +1,202 @@
+/* Specific styles for the admin panel */
+body {
+    background-color: #FAFAFA;
+}
+
+.admin-header {
+    background-color: #FFFFFF;
+    border-bottom: 1px solid #E0E0E0;
+    padding: 1rem 2rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+}
+
+.admin-header .logo a {
+    font-family: 'Lora', serif;
+    font-size: 1.5rem;
+    color: #2F4858;
+    text-decoration: none;
+    font-weight: 500;
+}
+
+.admin-user {
+    display: flex;
+    align-items: center;
+}
+
+.admin-user span {
+    margin-right: 1.5rem;
+    font-weight: bold;
+    color: #333;
+}
+/* We can re-use .btn-secondary from our main style.css */
+
+.admin-container {
+    display: flex;
+}
+
+.admin-sidebar {
+    width: 220px; /* Fixed width sidebar */
+    background-color: #FFFFFF;
+    height: calc(100vh - 70px); /* Full height minus header */
+    border-right: 1px solid #E0E0E0;
+    padding: 1.5rem 0;
+}
+
+.admin-sidebar ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.admin-sidebar ul li a {
+    display: block;
+    padding: 0.85rem 1.5rem;
+    color: #333;
+    text-decoration: none;
+    font-weight: 700;
+    border-left: 4px solid transparent;
+    transition: all 0.3s ease;
+}
+
+.admin-sidebar ul li a:hover {
+    background-color: #f7f7f7;
+    color: #2F4858;
+    border-left: 4px solid #2F4858;
+}
+
+.admin-content {
+    flex-grow: 1; /* Take up all remaining space */
+    padding: 2rem;
+    background-color: #FAFAFA;
+}
+
+/* Re-usable Card for dashboard items */
+.admin-card {
+    background-color: #FFFFFF;
+    border-radius: 8px;
+    padding: 1.5rem;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+    margin-bottom: 1.5rem;
+}
+.admin-card h2, .admin-card h3 {
+    font-family: 'Lora', serif;
+    color: #2F4858;
+    margin-top: 0;
+    border-bottom: 1px solid #E0E0E0;
+    padding-bottom: 0.5rem;
+}
+/* Dashboard Specific Styles */
+.dashboard-stats-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1.5rem;
+    margin-bottom: 1.5rem;
+}
+
+.stat-card {
+    background-color: #FFFFFF;
+    border-radius: 8px;
+    padding: 1.5rem;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+    border-left: 5px solid #2F4858; /* Theme color accent */
+}
+
+.stat-card h3 {
+    font-family: 'Lora', serif;
+    color: #555;
+    font-size: 1rem;
+    margin: 0 0 0.5rem 0;
+    text-transform: uppercase;
+}
+
+.stat-card p {
+    font-size: 2.2rem;
+    font-weight: 700;
+    color: #2F4858;
+    margin: 0;
+}
+
+/* Admin Tables */
+.admin-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 1rem;
+}
+
+.admin-table th, .admin-table td {
+    text-align: left;
+    padding: 1rem;
+    border-bottom: 1px solid #E0E0E0;
+}
+
+.admin-table th {
+    background-color: #F5F5F5;
+    font-family: 'Lora', serif;
+    color: #333;
+    font-weight: 600;
+}
+
+.admin-table tr:hover {
+    background-color: #FAFAFA; /* Highlight row on hover */
+}
+
+/* Status Badges */
+.status-badge {
+    padding: 0.25rem 0.6rem;
+    border-radius: 12px;
+    font-size: 0.85rem;
+    font-weight: bold;
+    text-transform: uppercase;
+}
+
+/* Colors for different statuses */
+.status-pending {
+    background-color: #FFF3E0;
+    color: #E65100; /* Orange */
+}
+
+.status-shipped {
+    background-color: #E3F2FD;
+    color: #1565C0; /* Blue */
+}
+
+.status-delivered {
+    background-color: #E8F5E9;
+    color: #2E7D32; /* Green */
+}
+
+.status-cancelled {
+    background-color: #FFEBEE;
+    color: #C62828; /* Red */
+}
+
+/* Small Button for the table */
+.btn-small {
+    padding: 0.4rem 0.8rem;
+    background-color: #2F4858;
+    color: white;
+    text-decoration: none;
+    border-radius: 4px;
+    font-size: 0.85rem;
+    transition: background-color 0.2s;
+}
+
+.btn-small:hover {
+    background-color: #3e5f72;
+}    
+/* Two-column layout for details page */
+.admin-container-grid {
+    display: grid;
+    grid-template-columns: 1fr 2fr; /* Info is 1 part, Items are 2 parts */
+    gap: 1.5rem;
+}
+
+/* On mobile, stack them */
+@media (max-width: 900px) {
+    .admin-container-grid {
+        grid-template-columns: 1fr;
+    }
+}
